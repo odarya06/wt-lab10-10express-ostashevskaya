@@ -1,0 +1,2 @@
+{"application":"Web Technologies","technology":"Node.js + Express","database":"PostgreSQL","lab":"WT-10","version":"1.0.0","endpoints":["GET /","GET /api/info","GET /api/db-test","GET /api/products","GET /api/products/:id","GET /api/products/search?name=...","POST /api/products","PUT /api/products/:id","DELETE /api/products/:id"]}
+HTTP 200

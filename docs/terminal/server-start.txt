@@ -1,0 +1,12 @@
+
+> wt-lab10-10express-ostashevskaya@1.0.0 start
+> node app.js
+
+Server started on port 3000
+GET /api/db-test -> 200 (26 ms)
+SIGTERM received, shutting down...
+
+> wt-lab10-10express-ostashevskaya@1.0.0 start
+> node app.js
+
+Server started on port 3000

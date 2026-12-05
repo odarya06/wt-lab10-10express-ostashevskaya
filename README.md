@@ -318,11 +318,12 @@ BASE_URL=http://localhost:3000 bash docs/api-test.sh
 ## Отчёт и материалы проверки
 
 - отчёт: `docs/otchet/wt-lab10-ostashevskaya.docx`;
+- PDF-версия отчёта: `docs/otchet/wt-lab10-ostashevskaya.pdf`;
 - протокол проверки API: `docs/api-test-local.txt`;
 - проверка данных в PostgreSQL: `docs/db-check-local.txt`;
 - проверка цепочки HTTP → Express → SQL → PostgreSQL:
   `docs/db-crud-demo-local.txt`;
-- скриншоты ответов API и вывода psql: `docs/screenshots/`.
+- скриншоты кода и вывода команд: `docs/screenshots/`.
 
 ## Ссылки
 

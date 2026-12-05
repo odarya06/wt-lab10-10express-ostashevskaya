@@ -1,0 +1,8 @@
+REPOSITORY                        TAG         SIZE
+wt10-api                          latest      248MB
+<none>                            <none>      248MB
+node                              22-alpine   235MB
+wt-lab8-8razor-postgresql         latest      372MB
+<none>                            <none>      1.66GB
+postgres                          16-alpine   412MB
+postgres                          16          692MB

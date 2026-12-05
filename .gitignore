@@ -18,3 +18,5 @@ Thumbs.db
 
 # Временные материалы
 docs/tmp/
+__pycache__/
+*.pyc

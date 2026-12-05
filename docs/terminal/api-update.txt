@@ -1,0 +1,2 @@
+{"Id":7,"Name":"Клавиатура Pro","Category":"Аксессуары","Price":220,"IsAvailable":true,"CreatedAt":"2026-12-05T22:04:23.513Z","Description":"Обновлённое описание"}
+HTTP 200

@@ -1,0 +1,2 @@
+{"Id":7,"Name":"Клавиатура","Category":"Аксессуары","Price":150,"IsAvailable":true,"CreatedAt":"2026-12-05T22:04:23.513Z","Description":"Механическая клавиатура"}
+HTTP 201

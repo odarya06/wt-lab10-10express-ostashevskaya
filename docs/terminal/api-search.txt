@@ -1,0 +1,2 @@
+[{"Id":1,"Name":"Ноутбук Lenovo ThinkPad E14","Category":"Компьютеры","Price":2899,"IsAvailable":true,"CreatedAt":"2026-11-27T22:03:20.585Z","Description":"14-дюймовый ноутбук для офисной работы: Core i5, 16 ГБ ОЗУ, SSD 512 ГБ."}]
+HTTP 200

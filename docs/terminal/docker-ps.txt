@@ -1,0 +1,4 @@
+NAMES              IMAGE                STATUS              PORTS
+wt10-api           wt10-api             Up 45 seconds       0.0.0.0:3000->3000/tcp, :::3000->3000/tcp
+wt10-db            postgres:16-alpine   Up About a minute   5432/tcp
+wt-lab7-postgres   postgres:16          Up 2 weeks          0.0.0.0:5432->5432/tcp, :::5432->5432/tcp

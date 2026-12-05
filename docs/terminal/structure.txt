@@ -1,0 +1,20 @@
+wt-lab10-10express-ostashevskaya/
+├── db/
+│   ├── index.js            пул соединений PostgreSQL
+│   ├── schema.sql          подготовка таблицы Products
+│   └── seed.sql            начальные данные
+├── docs/
+│   ├── api-test.sh         проверка API
+│   ├── db-check.sql        проверка PostgreSQL
+│   ├── otchet/             отчёт по работе
+│   ├── screenshots/        скриншоты для отчёта
+│   ├── terminal/           вывод команд
+│   └── tools/              рендер скриншотов и отчёта
+├── app.js                  Express-приложение
+├── package.json
+├── package-lock.json
+├── .env.example
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+└── render.yaml

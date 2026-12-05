@@ -1,0 +1,14 @@
+BEGIN
+NOTICE:  relation "Products" already exists, skipping
+CREATE TABLE
+NOTICE:  column "Description" of relation "Products" already exists, skipping
+ALTER TABLE
+NOTICE:  column "CreatedAt" of relation "Products" already exists, skipping
+ALTER TABLE
+DO
+ALTER TABLE
+ALTER TABLE
+DO
+CREATE INDEX
+NOTICE:  relation "IX_Products_Name" already exists, skipping
+COMMIT
