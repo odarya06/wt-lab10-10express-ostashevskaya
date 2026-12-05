@@ -1,0 +1,26 @@
+{
+  "name": "wt-lab10-10express-ostashevskaya",
+  "version": "1.0.0",
+  "description": "REST API на Express с подключением PostgreSQL (WT-10)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "express",
+    "postgresql",
+    "rest-api",
+    "wt-lab10"
+  ],
+  "author": "Дарья Осташевская",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}

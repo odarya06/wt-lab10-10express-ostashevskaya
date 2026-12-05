@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: wt-lab10-10express-ostashevskaya
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      # Строка подключения к PostgreSQL из WT-7/WT-8.
+      # Значение задаётся в панели Render и не хранится в Git.
+      - key: DATABASE_URL
+        sync: false
+      # Для внешней строки подключения Render раскомментируйте:
+      # - key: DATABASE_SSL
+      #   value: "true"
