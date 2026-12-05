@@ -1041,6 +1041,11 @@ add_code("""services:
       # - key: DATABASE_SSL
       #   value: "true\"""")
 
+para("Развёртывание через Blueprint можно запустить по ссылке "
+     "https://render.com/deploy?repo="
+     "https://github.com/odarya06/wt-lab10-10express-ostashevskaya. "
+     "Render запросит значение DATABASE_URL при создании сервиса.")
+
 para("Порядок публикации:")
 for item in [
     "создать в Render новый Web Service и выбрать репозиторий проекта;",

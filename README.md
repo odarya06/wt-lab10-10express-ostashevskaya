@@ -310,6 +310,11 @@ BASE_URL=http://localhost:3000 bash docs/api-test.sh
 Файл `render.yaml` содержит описание Web Service и переменной `DATABASE_URL`
 (`sync: false`), поэтому его можно использовать как Blueprint.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/odarya06/wt-lab10-10express-ostashevskaya)
+
+При развёртывании через Blueprint Render запросит значение `DATABASE_URL` —
+укажите строку подключения к PostgreSQL из WT-7/WT-8.
+
 ## Отчёт и материалы проверки
 
 - отчёт: `docs/otchet/wt-lab10-ostashevskaya.docx`;
